@@ -14,7 +14,7 @@ total = 0   # number of toads
 
 def total_toads(counts):
     """Return the total number of toads in all nights."""
-    global total
+    total = 0
     for count in counts:
         total = total + count
     return total
@@ -23,7 +23,7 @@ def total_toads(counts):
 def mean_per_night(counts):
     """Return the mean number of toads per night."""
     mean = total_toads(counts) / len(counts)
-    print(mean)
+    return mean
 
 
 def busiest_night(counts):
@@ -32,7 +32,7 @@ def busiest_night(counts):
     for i in range(len(counts)):
         if counts[i] > counts[best]:
             best = i
-    return best
+    return best +1
 
 
 def report(name, counts):
